@@ -96,6 +96,12 @@
       "dataMax": 99991231,
       "dataMin": 20220622
     },
+    "DEBX11-TRD CORE DI F11": {
+      "codNeg": "DEBX11",
+      "nome": "TRD CORE DI F11",
+      "dataMax": 99991231,
+      "dataMin": 20261210
+    },
     "FBOV11-GLPG IBOV FAF11": {
       "codNeg": "FBOV11",
       "nome": "GLPG IBOV FAF11",
@@ -317,6 +323,12 @@
       "nome": "NULFSRANBIMAF11",
       "dataMax": 99991231,
       "dataMin": 20251216
+    },
+    "NTB511-BB ETF IMAB5F11": {
+      "codNeg": "NTB511",
+      "nome": "BB ETF IMAB5F11",
+      "dataMax": 99991231,
+      "dataMin": 20261210
     },
     "NTNF11-INVESTOV8PREF11": {
       "codNeg": "NTNF11",
