@@ -432,6 +432,12 @@
       "dataMax": 99991231,
       "dataMin": 20260223
     },
+    "TRJR11-BTGP TRJR F11": {
+      "codNeg": "TRJR11",
+      "nome": "BTGP TRJR F11",
+      "dataMax": 99991231,
+      "dataMin": 20261211
+    },
     "WEJR11-BTGP WEJR F11": {
       "codNeg": "WEJR11",
       "nome": "BTGP WEJR F11",
