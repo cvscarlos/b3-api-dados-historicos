@@ -396,6 +396,12 @@
       "dataMax": 99991231,
       "dataMin": 20260430
     },
+    "PRNX11-BB ETF IRFM F11": {
+      "codNeg": "PRNX11",
+      "nome": "BB ETF IRFM F11",
+      "dataMax": 99991231,
+      "dataMin": 20261214
+    },
     "SELI11-BB ETF SELICF11": {
       "codNeg": "SELI11",
       "nome": "BB ETF SELICF11",
