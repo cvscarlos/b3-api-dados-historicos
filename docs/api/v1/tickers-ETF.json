@@ -66,6 +66,12 @@
       "dataMax": 99991231,
       "dataMin": 20230926
     },
+    "BIMA11-BB ETF IMA-BF11": {
+      "codNeg": "BIMA11",
+      "nome": "BB ETF IMA-BF11",
+      "dataMax": 99991231,
+      "dataMin": 20261216
+    },
     "BLFT11-B INDEX BLFTF11": {
       "codNeg": "BLFT11",
       "nome": "B INDEX BLFTF11",
