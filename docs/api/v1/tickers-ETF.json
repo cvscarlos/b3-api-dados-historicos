@@ -60,6 +60,12 @@
       "dataMax": 99991231,
       "dataMin": 20201116
     },
+    "BANX11-TREND LF S1 F11": {
+      "codNeg": "BANX11",
+      "nome": "TREND LF S1 F11",
+      "dataMax": 99991231,
+      "dataMin": 20261221
+    },
     "BDAP11-BB ETF DAP5 F11": {
       "codNeg": "BDAP11",
       "nome": "BB ETF DAP5 F11",
