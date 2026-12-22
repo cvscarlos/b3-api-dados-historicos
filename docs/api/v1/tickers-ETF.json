@@ -456,6 +456,12 @@
       "dataMax": 99991231,
       "dataMin": 20261211
     },
+    "TSOU11-BB ETF LFTB F11": {
+      "codNeg": "TSOU11",
+      "nome": "BB ETF LFTB F11",
+      "dataMax": 99991231,
+      "dataMin": 20261222
+    },
     "WEJR11-BTGP WEJR F11": {
       "codNeg": "WEJR11",
       "nome": "BTGP WEJR F11",
